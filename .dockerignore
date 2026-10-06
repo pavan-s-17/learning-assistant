@@ -1,0 +1,7 @@
+.git
+.data
+.env
+node_modules
+sources
+AGENTS.md
+npm-debug.log

@@ -1,0 +1,17 @@
+{
+  "name": "learnly-learning-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "dependencies": {
+    "mammoth": "^1.10.0",
+    "pdf-parse": "^2.4.4"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --env-file-if-exists=.env --watch --disable-warning=ExperimentalWarning server/index.js",
+    "check": "node --check server/index.js && node --check server/ai.js && node --check js/app.js && node --check js/api.js && node --check js/auth.js && node --check js/progress.js && node --check js/sources.js && node --check js/learning.js && node --check js/quiz.js && node --check js/ui.js",
+    "test": "node --test"
+  }
+}

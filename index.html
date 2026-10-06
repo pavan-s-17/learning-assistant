@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc"><title>Learnly — AI Learning Assistant</title>
+  <link rel="stylesheet" href="css/style.css?v=20261001h"><link rel="stylesheet" href="css/responsive.css?v=20261001h">
+</head>
+<body>
+  <section id="auth-screen" class="auth-screen" hidden></section>
+  <div class="app-shell" id="app-shell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Learnly home"><span class="brand-mark">✳</span><span>learnly<span class="brand-dot">.</span></span></a>
+      <div class="workspace-label">YOUR WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span>⌂</span> Home</button>
+        <button class="nav-item" data-view="sources"><span>▤</span> My sources</button>
+        <button class="nav-item" data-view="course"><span>◫</span> Course path</button>
+        <button class="nav-item" data-view="analytics"><span>◷</span> My activity</button>
+      </nav>
+      <div class="side-course-head"><span>YOUR COURSE</span><button class="icon-button" id="new-course" aria-label="Add a course">＋</button></div>
+      <button class="course-chip" data-view="course"><span class="course-icon">⌘</span><span><b id="sidebar-course-name">Computer Networks</b><small id="sidebar-course-progress">Open chapter path</small></span><span class="tiny-chevron">›</span></button>
+      <div class="sidebar-bottom"><button class="nav-item" data-view="settings"><span>⚙</span> Settings</button><button class="nav-item" data-action="sign-out"><span>⇥</span> Sign out</button><div class="profile"><div class="avatar">S</div><span><b id="profile-name">Student</b><small>Private learning account</small></span><span class="tiny-chevron">···</span></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menu-toggle" aria-label="Open menu">☰</button><div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="crumb-current">Home</strong></div><div class="top-actions"><span class="today-label" id="today-label"></span><button class="icon-button theme-toggle" id="theme-toggle" aria-label="Toggle theme">☼</button><div class="avatar small-avatar">S</div></div></header>
+      <div class="page-content" id="view-root" tabindex="-1"></div>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <dialog id="modal" class="modal"></dialog>
+  <script src="js/boot-guard.js"></script>
+  <script type="module" src="js/app.js?v=20261001h"></script>
+</body>
+</html>

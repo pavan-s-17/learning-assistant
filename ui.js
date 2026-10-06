@@ -1,0 +1,2 @@
+export function toast(message){const region=document.querySelector('#toast-region'),el=document.createElement('div');el.className='toast';el.textContent=message;region.append(el);setTimeout(()=>el.remove(),3000);}
+export function modal(title,body,actions=''){const d=document.querySelector('#modal');d.innerHTML=`<h2>${title}</h2>${body}<div class="modal-actions">${actions}</div>`;d.showModal();d.addEventListener('click',e=>{if(e.target===d)d.close();},{once:true});return d;}
